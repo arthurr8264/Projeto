@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visualizador Insertion Sort Pro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container glass-panel">
+        <h1>Visualizador de Insertion Sort</h1>
+        
+        <div class="controls">
+            <input type="text" id="csvInput" placeholder="Ex: 45, 12, 89, 33, 1, 9">
+            <button id="btnLoad">Carregar Dados</button>
+            <button id="btnSort" disabled>Ordenar</button>
+        </div>
+
+        <div class="status-panel">
+            <div class="status-box glass-panel">
+                <span class="status-label">Chave Atual:</span>
+                <span id="currentKey" class="status-value highlight-key">-</span>
+            </div>
+            <div class="status-box glass-panel">
+                <span class="status-label">Comparando com:</span>
+                <span id="comparingWith" class="status-value highlight-compare">-</span>
+            </div>
+        </div>
+
+        <div id="visualization" class="visualization glass-panel">
+            </div>
+
+        <div id="log" class="log glass-panel">Aguardando dados...</div>
+    </div>
+
+    <script src="script.js"></script> 
+</body>
+</html>
